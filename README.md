@@ -389,7 +389,7 @@ API keys and private configuration values are stored locally and are not uploade
 
 # Author
 
-**Alexander Jonah**
+**A Alexander Jonah**
 
 Computer Science Engineer
 
